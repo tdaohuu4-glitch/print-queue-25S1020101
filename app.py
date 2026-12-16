@@ -35,3 +35,5 @@ if __name__ == "__main__":
     print("Gửi 0 trang:", gui_lenh_in("SV02", 0))            # False (< 1)
     print("Gửi 25 trang:", gui_lenh_in("SV02", 25))          # False (> TRANG_TOI_DA)
     print("Gửi SV02 (20 trang):", gui_lenh_in("SV02", 20))   # True
+    tong_trang = xem_hang_doi()
+    print("Tổng số trang đang chờ in:", tong_trang)          
